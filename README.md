@@ -110,6 +110,7 @@ It highlights:
 
 ## 📸 Dashboard Preview
 
+
 ### Home
 ![Home Dashboard](Screenshots/home.png)
 
@@ -121,6 +122,7 @@ It highlights:
 
 ### Insights
 ![Business Insights Dashboard](Screenshots/insights.png)
+
 
 ---
 
